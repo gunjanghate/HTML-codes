@@ -1,0 +1,29 @@
+h1{
+    color: #333;
+    -webkit-text-stroke: 0.1vw black;
+    text-transform: capitalize;
+    position: relative;
+  }
+h1::before{
+    content: attr(h1-here);
+    position: absolute;
+    width: 0;
+    height: 100%;
+    color: darkblue;
+    left: 0%;
+    right: 0%;
+    overflow: hidden;
+    animation: ani 4s linear infinite;
+    border-right: 3px solid salmon;
+  }
+  @keyframes ani {
+    0%, 10%, 100%{
+      width: 0;
+      text-shadow: 0 0 20px gainsboro;
+    }
+    50%, 75%{
+      width: 100%;
+      text-shadow: 0 0 20px gainsboro;
+    }
+    
+  }
